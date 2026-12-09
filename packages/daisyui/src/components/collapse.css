@@ -144,9 +144,7 @@
     &:is([open]) {
       &.collapse-arrow {
         > .collapse-title:after {
-          @media (prefers-reduced-motion: no-preference) {
-            transform: translateY(-50%) rotate(225deg);
-          }
+          transform: translateY(-50%) rotate(225deg);
         }
       }
     }
@@ -154,9 +152,7 @@
     &.collapse-open {
       &.collapse-arrow {
         > .collapse-title:after {
-          @media (prefers-reduced-motion: no-preference) {
-            transform: translateY(-50%) rotate(225deg);
-          }
+          transform: translateY(-50%) rotate(225deg);
         }
       }
     }
