@@ -44,6 +44,6 @@ The plugin's daisyUI skill is available as a slash command:
 /daisyui Make a login form
 ```
 
-Read the [Grok Build plugin docs](https://docs.x.ai/build/features/skills-plugins-marketplaces) for plugin paths, marketplaces, and Claude Code compatibility.
+Read the [Grok Build plugin docs](https://docs.grok.com/build/features/skills-plugins-marketplaces) for plugin paths, marketplaces, and Claude Code compatibility.
 
 For on-demand component snippets and lower token usage, use [daisyUI Blueprint MCP server](/blueprint/).

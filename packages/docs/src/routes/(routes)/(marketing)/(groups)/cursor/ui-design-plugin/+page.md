@@ -1,6 +1,6 @@
 ---
-title: UI design plugin for Cursor
-desc: Install the daisyUI plugin for Cursor to use daisyUI skill context while generating UI in Agent Mode.
+title: UI design plugin for Grok Build
+desc: Install the daisyUI plugin for Grok Build to use daisyUI skill context while generating UI in Agent Mode.
 layout: contentLanding
 keywords: ui design plugin for cursor, cursor plugin ui design, daisyui plugin cursor
 ---
@@ -9,13 +9,13 @@ keywords: ui design plugin for cursor, cursor plugin ui design, daisyui plugin c
   import Translate from "$components/Translate.svelte"
 </script>
 
-A UI design plugin for Cursor keeps daisyUI guidance inside the editor workflow. Cursor plugins can bundle rules, skills, commands, [MCP servers](/cursor/ui-design-mcp-server/), agents, and hooks. For daisyUI, the plugin gives Agent Mode access to design skill instructions.
+A UI design plugin for Grok Build keeps daisyUI guidance inside the editor workflow. Grok Build plugins can bundle rules, skills, commands, [MCP servers](/cursor/ui-design-mcp-server/), agents, and hooks. For daisyUI, the plugin gives Agent Mode access to design skill instructions.
 
 ## Why use the plugin path
 
-A pasted prompt is temporary. A [plugin](/cursor/use-less-tokens/) stays available through Cursor settings and can be managed with other project or user extensions. That is useful when you generate UI often and want one repeatable setup.
+A pasted prompt is temporary. A [plugin](/cursor/use-less-tokens/) stays available through Grok Build settings and can be managed with other project or user extensions. That is useful when you generate UI often and want one repeatable setup.
 
-The daisyUI plugin helps Cursor avoid inventing a new mini design system on every screen. It points the agent toward component names.
+The daisyUI plugin helps Grok Build avoid inventing a new mini design system on every screen. It points the agent toward component names.
 
 ## Component intent
 
@@ -26,15 +26,11 @@ The daisyUI plugin helps Cursor avoid inventing a new mini design system on ever
 </div>
 ```
 
-Cursor can see this as tabs, not a random row of links.
+Grok Build can see this as tabs, not a random row of links.
 
 ## Install
 
-1. Open Cursor settings with Cmd + comma.
-2. Go to Plugins.
-3. Search for https://github.com/saadeghi/daisyui.
-4. Click daisyui.
-5. Click Add to Cursor.
+Follow the [Grok Build plugin setup guide](/docs/plugin/grok/).
 
 Then prompt with:
 
@@ -42,10 +38,10 @@ Then prompt with:
 /daisyui
 ```
 
-Read [daisyUI plugin for Cursor](/docs/plugin/cursor/). Use [Blueprint MCP](/docs/mcp/cursor/) when on-demand context matters more than plugin packaging.
+Read [daisyUI plugin for Grok Build](/docs/plugin/grok/). Use [Blueprint MCP](/docs/mcp/grok/) when on-demand context matters more than plugin packaging.
 
 ## When the plugin is the right fit
 
-Use the plugin when you want Cursor to keep daisyUI guidance available across repeated sessions. This is different from a single prompt. The plugin is better for teams, frequent UI generation, or projects where several developers want the same agent behavior.
+Use the plugin when you want Grok Build to keep daisyUI guidance available across repeated sessions. This is different from a single prompt. The plugin is better for teams, frequent UI generation, or projects where several developers want the same agent behavior.
 
-For one-off experimentation, the skill command is enough. For larger screens where Cursor needs current component details during the task, Blueprint MCP is the stronger option. The plugin sits between those two paths: simple to manage, reusable, and focused on agent guidance.
+For one-off experimentation, the skill command is enough. For larger screens where Grok Build needs current component details during the task, Blueprint MCP is the stronger option. The plugin sits between those two paths: simple to manage, reusable, and focused on agent guidance.

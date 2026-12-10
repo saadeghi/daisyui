@@ -1,6 +1,6 @@
 ---
-title: UI design MCP server for Cursor
-desc: Use daisyUI Blueprint MCP in Cursor to generate UI with on-demand Tailwind CSS component context.
+title: UI design MCP server for Grok Build
+desc: Use daisyUI Blueprint MCP in Grok Build to generate UI with on-demand Tailwind CSS component context.
 layout: contentLanding
 keywords: ui design mcp server for cursor, cursor mcp ui design, daisyui blueprint cursor
 ---
@@ -9,11 +9,13 @@ keywords: ui design mcp server for cursor, cursor mcp ui design, daisyui bluepri
   import Translate from "$components/Translate.svelte"
 </script>
 
-A [UI design MCP server for Cursor](/cursor/reduce-token-usage/) gives Agent Mode a focused source of daisyUI context. Instead of pasting component rules into every request, Cursor can connect to Blueprint MCP and fetch the details it needs while building the screen.
+A [UI design MCP server for Grok Build](/cursor/reduce-token-usage/) gives Agent Mode a focused source of daisyUI context. Instead of pasting component rules into every request, Grok Build can connect to Blueprint MCP and fetch the details it needs while building the screen.
 
-## Why Cursor benefits
+<span id="why-cursor-benefits"></span>
 
-Cursor works inside the editor, so it can move quickly from prompt to code. Speed is not enough when the repo contains mixed UI patterns. The agent needs a source of truth for components, themes, and repeated layout parts.
+## Why Grok Build benefits
+
+Grok Build works inside the editor, so it can move quickly from prompt to code. Speed is not enough when the repo contains mixed UI patterns. The agent needs a source of truth for components, themes, and repeated layout parts.
 
 [Blueprint MCP](/blueprint/) separates the screen request from the design reference. You describe the admin layout, checkout flow, or dashboard. The MCP server provides daisyUI component context.
 
@@ -27,7 +29,7 @@ Cursor works inside the editor, so it can move quickly from prompt to code. Spee
 </div>
 ```
 
-A named drawer is easier for Cursor to revise than a hand-built sidebar.
+A named drawer is easier for Grok Build to revise than a hand-built sidebar.
 
 ## Install
 
@@ -48,4 +50,4 @@ A named drawer is easier for Cursor to revise than a hand-built sidebar.
 }
 ```
 
-Set LICENSE, EMAIL, and optional FIGMA values. Then prompt: "Build a responsive admin layout with daisyUI. use Blueprint MCP". Read [daisyUI MCP for Cursor](/docs/mcp/cursor/).
+Set LICENSE, EMAIL, and optional FIGMA values. Then prompt: "Build a responsive admin layout with daisyUI. use Blueprint MCP". Read [daisyUI MCP for Grok Build](/docs/mcp/grok/).

@@ -1,6 +1,6 @@
 ---
-title: How to design UI with Cursor
-desc: Design UI with Cursor Agent Mode using daisyUI skill, plugin, or MCP context for cleaner Tailwind CSS output.
+title: How to design UI with Grok Build
+desc: Design UI with Grok Build Agent Mode using daisyUI skill, plugin, or MCP context for cleaner Tailwind CSS output.
 layout: contentLanding
 keywords: how to design ui with cursor, cursor ui design, daisyui cursor
 ---
@@ -9,21 +9,21 @@ keywords: how to design ui with cursor, cursor ui design, daisyui cursor
   import Translate from "$components/Translate.svelte"
 </script>
 
-To design UI with [Cursor](/cursor/frontend-skill/), give Agent Mode a precise screen request and a reusable component source. Cursor can edit quickly, but the prompt still needs a design system.
+To design UI with [Grok Build](/cursor/frontend-skill/), give Agent Mode a precise screen request and a reusable component source. Grok Build can edit quickly, but the prompt still needs a design system.
 
 ## Write the UI as parts
 
-Name the page and the components: navbar, drawer, cards, table, alerts, modal, tabs, inputs, and buttons. This keeps Cursor from turning every visual choice into custom utility chains.
+Name the page and the components: navbar, drawer, cards, table, alerts, modal, tabs, inputs, and buttons. This keeps Grok Build from turning every visual choice into custom utility chains.
 
 ## Choose a setup
 
 Free skill:
 
 ```sh:Terminal
-npx skills add saadeghi/daisyui --agent cursor --yes
+npx skills add saadeghi/daisyui --agent grok --yes
 ```
 
-Plugin: open Cursor settings, go to Plugins, search for https://github.com/saadeghi/daisyui, choose daisyui, and click Add to Cursor.
+Plugin: follow the [Grok Build plugin setup guide](/docs/plugin/grok/).
 
 MCP:
 
@@ -50,10 +50,12 @@ MCP:
 Design a CRM contact page with daisyUI. Use tabs for overview and activity, badges for lifecycle stage, a table for deals, and a modal for notes.
 ```
 
-See [skill](/docs/skill/cursor/), [plugin](/docs/plugin/cursor/), and [MCP](/docs/mcp/cursor/) setup guides.
+See [skill](/docs/skill/grok/), [plugin](/docs/plugin/grok/), and [MCP](/docs/mcp/grok/) setup guides.
 
-## Keep Cursor grounded in the repo
+<span id="keep-cursor-grounded-in-the-repo"></span>
 
-Ask Cursor to inspect nearby UI before generating a new screen. Then tell it to prefer [daisyUI components](/cursor/ui-design-skill-guide/) for repeated controls. This avoids a common failure: a new page that looks isolated from the rest of the app.
+## Keep Grok Build grounded in the repo
+
+Ask Grok Build to inspect nearby UI before generating a new screen. Then tell it to prefer [daisyUI components](/cursor/ui-design-skill-guide/) for repeated controls. This avoids a common failure: a new page that looks isolated from the rest of the app.
 
 When the first draft lands, use a focused follow-up: "Keep the layout, but replace custom controls with daisyUI components and preserve existing routes." That keeps the edit narrow.

@@ -151,16 +151,15 @@ Watch [more videos here →](/blueprint/#demos)
 
 ## Use Blueprint 1.5 with your own coding agent
 
-Blueprint MCP works with Claude Code, Codex, Grok Build, VS Code Copilot, Cursor, OpenCode, Antigravity, etc. Install the MCP server for your agent, add your license key, then mention Blueprint in your prompt.
+Blueprint MCP works with Claude Code, Codex, Grok Build, VS Code Copilot, OpenCode, Antigravity, etc. Install the MCP server for your agent, add your license key, then mention Blueprint in your prompt.
 
 <div class="flex flex-wrap items-center justify-between gap-4">
   <img class="size-10" src="https://img.daisyui.com/images/logos/claude-code.svg" alt="Claude Code" width="36" height="36">
   <img class="size-10" src="https://img.daisyui.com/images/logos/codex.svg" alt="Codex" width="36" height="36">
   <img class="size-10" src="https://img.daisyui.com/images/logos/copilot.svg" alt="VS Code Copilot" width="36" height="36">
-  <img class="size-10" src="https://img.daisyui.com/images/logos/cursor.svg" alt="Cursor" width="36" height="36">
-  <img class="size-10" src="https://img.daisyui.com/images/logos/opencode.svg" alt="OpenCode" width="36" height="36">
   <img class="size-10" src="https://img.daisyui.com/images/logos/grok.svg" alt="Grok Build" width="36" height="36">
+  <img class="size-10" src="https://img.daisyui.com/images/logos/opencode.svg" alt="OpenCode" width="36" height="36">
   <img class="size-10" src="https://img.daisyui.com/images/logos/antigravity.svg" alt="Antigravity" width="36" height="36">
 </div>
 
-Visit the [Blueprint MCP page](/blueprint/) to see generated UI examples. Read [Blueprint MCP installation guides here](/blueprint/cursor/). You can also find [Blueprint v1.5 changelog here](/blueprint/changelog/).
+Visit the [Blueprint MCP page](/blueprint/) to see generated UI examples. Read [Blueprint MCP installation guides here](/blueprint/grok/). You can also find [Blueprint v1.5 changelog here](/blueprint/changelog/).

@@ -85,4 +85,4 @@ The short prompt works because the workflow contains the detailed instructions. 
 
 That is the practical difference between giving an agent more instructions and using an MCP server that makes the agent follow them.
 
-See the [Blueprint workflow](/blueprint/workflow/) or follow the setup guide for [Codex](/blueprint/codex/), [Claude Code](/blueprint/claudecode/), or [Cursor](/blueprint/cursor/).
+See the [Blueprint workflow](/blueprint/workflow/) or follow the setup guide for [Codex](/blueprint/codex/), [Claude Code](/blueprint/claudecode/), or [Grok Build](/blueprint/grok/).

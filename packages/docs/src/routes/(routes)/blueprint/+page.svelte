@@ -165,13 +165,6 @@
       agent: "codex",
     },
     {
-      name: "Grok Build",
-      slug: "grok",
-      guideHref: "/blueprint/grok/",
-      icon: "grok",
-      agent: "grok",
-    },
-    {
       name: "VS Code Copilot",
       slug: "copilot",
       guideHref: "/blueprint/vscode/",
@@ -179,11 +172,11 @@
       agent: "github-copilot",
     },
     {
-      name: "Cursor",
-      slug: "cursor",
-      guideHref: "/blueprint/cursor/",
-      icon: "cursor",
-      agent: "cursor",
+      name: "Grok Build",
+      slug: "grok",
+      guideHref: "/blueprint/grok/",
+      icon: "grok",
+      agent: "grok",
     },
     {
       name: "OpenCode",
@@ -199,6 +192,9 @@
       icon: "antigravity",
       agent: "antigravity",
     },
+    { name: "Pi", slug: "pi", guideHref: "/blueprint/pi/", icon: "pi" },
+    { name: "Amp", slug: "amp", guideHref: "/blueprint/amp/", icon: "amp" },
+    { name: "DeepSeek Harness", slug: "deepseek", guideHref: "/blueprint/deepseek/", icon: "deepseek" },
   ]
 
   const blueprintPreviewBaseUrl = "https://img.daisyui.com/images/blueprint"
@@ -1594,7 +1590,7 @@
                 {$t("Get the license")}
               </a>
             </div>
-            <a class="btn btn-lg" href="/blueprint/cursor/">
+            <a class="btn btn-lg" href="/blueprint/grok/">
               {@render bookIcon()}
               {$t("Install guide")}
             </a>
@@ -2977,7 +2973,7 @@
               {@render keyIcon()}
               {$t("Get the license")}
             </a>
-            <a class="btn btn-lg" href="/blueprint/cursor/">
+            <a class="btn btn-lg" href="/blueprint/grok/">
               {@render bookIcon()}
               {$t("Install guide")}
             </a>

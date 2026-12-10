@@ -4,7 +4,7 @@ import { load as layoutLoad } from "../+layout.server.js"
 export async function entries() {
   const { skillEditors } = await layoutLoad()
   return skillEditors
-    .filter((editor) => editor.slug !== "grok")
+    .filter((editor) => editor.agent && editor.slug !== "grok")
     .map((editor) => ({ slug: editor.slug }))
 }
 

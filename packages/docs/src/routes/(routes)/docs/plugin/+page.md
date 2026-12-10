@@ -1,13 +1,12 @@
 ---
 title: Add daisyUI agent plugin
-desc: Install the daisyUI plugin for Codex, Grok Build, Cursor, or Claude Code so your agent can use the latest daisyUI skill.
+desc: Install the daisyUI plugin for Codex, Grok Build, or Claude Code so your agent can use the latest daisyUI skill.
 ---
 
 <script>
   import Translate from "$components/Translate.svelte"
   const editors = [
     { name: "Codex", slug: "codex", icon: "codex.svg" },
-    { name: "Cursor", slug: "cursor", icon: "cursor.svg" },
     { name: "Claude Code", slug: "claude-code", icon: "claude-code.svg" },
     { name: "Grok Build", slug: "grok", icon: "grok.svg" },
   ]

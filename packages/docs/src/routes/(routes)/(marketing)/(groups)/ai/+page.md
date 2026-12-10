@@ -15,7 +15,7 @@ AI can create a screen quickly. Revisions become harder when every component is 
 
 ## Choose your AI workflow
 
-- Use a coding agent: [Codex](/codex/), [Claude Code](/claude-code/), or [Cursor](/cursor/).
+- Use a coding agent: [Codex](/codex/), [Claude Code](/claude-code/), or [Grok Build](/cursor/).
 - Work with [Claude prompts](/claude/) to describe and generate an interface.
 - Choose a setup method: [skills](/docs/skill/) supply reusable instructions, [plugins](/docs/plugin/) package the skill for installation, and [MCP](/docs/mcp/) connects tools and resources during a task.
 

@@ -99,7 +99,7 @@ You can install daisyUI Skill with:
 ```sh:Terminal
 npx skills add saadeghi/daisyui
 ```
-It works with any coding agent (Codex, Claude, Cursor, etc.)
+It works with any coding agent (Codex, Claude, Grok Build, etc.)
 
 After that, prompt your agent like this:
 

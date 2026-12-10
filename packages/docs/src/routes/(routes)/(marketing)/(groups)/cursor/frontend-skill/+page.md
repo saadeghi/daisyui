@@ -1,6 +1,6 @@
 ---
-title: Cursor frontend skill
-desc: Add the daisyUI skill to Cursor so frontend code generation uses consistent components, themes, and shorter Tailwind CSS.
+title: Grok Build frontend skill
+desc: Add the daisyUI skill to Grok Build so frontend code generation uses consistent components, themes, and shorter Tailwind CSS.
 layout: contentLanding
 keywords: cursor frontend skill, frontend skill cursor, daisyui cursor skill
 ---
@@ -9,15 +9,17 @@ keywords: cursor frontend skill, frontend skill cursor, daisyui cursor skill
   import Translate from "$components/Translate.svelte"
 </script>
 
-Use the daisyUI frontend skill in Cursor to improve an existing issues page. Give the agent the current theme, issue data, and required states so it can preserve your application while changing the interface.
+Use the daisyUI frontend skill in Grok Build to improve an existing issues page. Give the agent the current theme, issue data, and required states so it can preserve your application while changing the interface.
 
-## What Cursor is
+<span id="what-cursor-is"></span>
 
-Cursor is a code editor with an agent that can read and edit project files. Use the [Cursor skill setup guide](/docs/skill/cursor/) to add daisyUI instructions to that workflow.
+## What Grok Build is
+
+Grok Build is a code editor with an agent that can read and edit project files. Use the [Grok Build skill setup guide](/docs/skill/grok/) to add daisyUI instructions to that workflow.
 
 ## The hidden cost of unstructured frontend prompts
 
-A request for a dashboard leaves the component choices and states unspecified. Name the current theme, the status filter, table headings, priority labels, and empty result. Ask Cursor to preserve existing creation actions and data handling.
+A request for a dashboard leaves the component choices and states unspecified. Name the current theme, the status filter, table headings, priority labels, and empty result. Ask Grok Build to preserve existing creation actions and data handling.
 
 ## daisyUI makes frontend output easier to steer
 
@@ -29,7 +31,7 @@ This small reference uses Svelte 5, Tailwind CSS 4, and daisyUI 5 in an applicat
 
 The sample data are fictional. Each issue has an `id`, `title`, `status`, and `priority`. This isolated list has no backend or creation workflow. Keep your application's existing creation action outside the list.
 
-The code below is a reference implementation for the task. A generation run in Cursor has not been recorded for this example.
+The code below is a reference implementation for the task. A generation run in Grok Build has not been recorded for this example.
 
 ```svelte:Issues.svelte
 <script>
@@ -85,21 +87,21 @@ The code below is a reference implementation for the task. A generation run in C
 
 Choose `open` to show one issue. Choose `blocked` to see the empty result. `All statuses` restores both rows. The data remain separate from the filter expression. Priority uses visible text, so color is not the only signal.
 
-The reference was compiled with Svelte 5 and checked in Chrome on September 11, 2026. The full list, filtered list, and empty result worked. The light and dark themes fit 375 px and 1280 px screens without page overflow. These checks verify the reference code; the Cursor generation check remains pending.
+The reference was compiled with Svelte 5 and checked in Chrome on September 11, 2026. The full list, filtered list, and empty result worked. The light and dark themes fit 375 px and 1280 px screens without page overflow. These checks verify the reference code; the Grok Build generation check remains pending.
 
 ## A skill keeps the guidance reusable
 
-The daisyUI skill supplies component and theme instructions. It does not add filtering, form submission, or a database. Before the task, check that Cursor can find the skill in the intended project. Use the skill selection controls available in your Cursor version. Generated class names alone do not prove that the agent loaded the skill.
+The daisyUI skill supplies component and theme instructions. It does not add filtering, form submission, or a database. Before the task, check that Grok Build can find the skill in the intended project. Use the skill selection controls available in your Grok Build version. Generated class names alone do not prove that the agent loaded the skill.
 
 ## Install
 
 Run this command from the intended project directory:
 
 ```sh:Terminal
-npx skills add saadeghi/daisyui --agent cursor --yes
+npx skills add saadeghi/daisyui --agent grok --yes
 ```
 
-[Set up the daisyUI skill for Cursor](/docs/skill/cursor/). This adds agent guidance; the application still needs Tailwind CSS and daisyUI configured.
+[Set up the daisyUI skill for Grok Build](/docs/skill/grok/). This adds agent guidance; the application still needs Tailwind CSS and daisyUI configured.
 
 ### Proposed issues-page prompt
 
@@ -121,10 +123,10 @@ Explain the changes and list the checks you run.
 
 Check the full list, an `open` result, and an empty `blocked` result. Use the keyboard to reach the filter and select a status. Confirm table headers, readable priorities, and visible focus. Test narrow and desktop widths in two enabled themes. Long titles must wrap or stay inside the table's scrolling region.
 
-Record the Cursor version, model if shown, skill revision, exact prompt, and any corrections when you run this task. Check the application in the browser before treating the generated page as complete.
+Record the Grok Build version, model if shown, skill revision, exact prompt, and any corrections when you run this task. Check the application in the browser before treating the generated page as complete.
 
 ## When to use the plugin
 
-The [Cursor plugin guide](/docs/plugin/cursor/) provides an alternative installation method for the daisyUI skill.
+The [Grok Build plugin guide](/docs/plugin/grok/) provides an alternative installation method for the daisyUI skill.
 
-[Set up the daisyUI skill for Cursor](/docs/skill/cursor/).
+[Set up the daisyUI skill for Grok Build](/docs/skill/grok/).
