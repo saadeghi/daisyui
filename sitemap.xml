@@ -154,6 +154,9 @@
     <loc>https://daisyui.com/blueprint/</loc>
   </url>
   <url>
+    <loc>https://daisyui.com/blueprint/amp/</loc>
+  </url>
+  <url>
     <loc>https://daisyui.com/blueprint/antigravity/</loc>
   </url>
   <url>
@@ -175,6 +178,9 @@
     <loc>https://daisyui.com/blueprint/cursor/</loc>
   </url>
   <url>
+    <loc>https://daisyui.com/blueprint/deepseek/</loc>
+  </url>
+  <url>
     <loc>https://daisyui.com/blueprint/figma/</loc>
   </url>
   <url>
@@ -185,6 +191,9 @@
   </url>
   <url>
     <loc>https://daisyui.com/blueprint/opencode/</loc>
+  </url>
+  <url>
+    <loc>https://daisyui.com/blueprint/pi/</loc>
   </url>
   <url>
     <loc>https://daisyui.com/blueprint/vscode/</loc>
@@ -739,6 +748,9 @@
     <loc>https://daisyui.com/docs/mcp/</loc>
   </url>
   <url>
+    <loc>https://daisyui.com/docs/mcp/amp/</loc>
+  </url>
+  <url>
     <loc>https://daisyui.com/docs/mcp/antigravity/</loc>
   </url>
   <url>
@@ -757,6 +769,9 @@
     <loc>https://daisyui.com/docs/mcp/cursor/</loc>
   </url>
   <url>
+    <loc>https://daisyui.com/docs/mcp/deepseek/</loc>
+  </url>
+  <url>
     <loc>https://daisyui.com/docs/mcp/grok/</loc>
   </url>
   <url>
@@ -764,6 +779,9 @@
   </url>
   <url>
     <loc>https://daisyui.com/docs/mcp/opencode/</loc>
+  </url>
+  <url>
+    <loc>https://daisyui.com/docs/mcp/pi/</loc>
   </url>
   <url>
     <loc>https://daisyui.com/docs/mcp/vscode/</loc>
@@ -794,6 +812,9 @@
   </url>
   <url>
     <loc>https://daisyui.com/docs/skill/</loc>
+  </url>
+  <url>
+    <loc>https://daisyui.com/docs/skill/deepseek/</loc>
   </url>
   <url>
     <loc>https://daisyui.com/docs/skill/grok/</loc>
@@ -1423,9 +1444,6 @@
     <loc>https://daisyui.com/docs/skill/codex/</loc>
   </url>
   <url>
-    <loc>https://daisyui.com/docs/skill/cursor/</loc>
-  </url>
-  <url>
     <loc>https://daisyui.com/docs/skill/copilot/</loc>
   </url>
   <url>
@@ -1433,6 +1451,12 @@
   </url>
   <url>
     <loc>https://daisyui.com/docs/skill/antigravity/</loc>
+  </url>
+  <url>
+    <loc>https://daisyui.com/docs/skill/pi/</loc>
+  </url>
+  <url>
+    <loc>https://daisyui.com/docs/skill/amp/</loc>
   </url>
   <url>
     <loc>https://daisyui.com/skills/daisyui/</loc>
