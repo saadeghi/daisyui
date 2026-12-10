@@ -34,7 +34,7 @@ classnames:
 
 > :INFO:
 >
-> If you want the collapsed content to be searcheable in browser use the [Collapse using details and summary tag](#-collapse-using-details-and-summary-tag)
+> If you want the collapsed content to be searchable in browser use the [Collapse using details and summary tag](#-collapse-using-details-and-summary-tag)
 
 ### ~Collapse with focus
 

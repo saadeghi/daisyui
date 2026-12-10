@@ -39,7 +39,7 @@ classnames:
 
 > :INFO:
 >
-> If you want the collapsed content to be searcheable in browser use the [Accordion using details](#accordion-using-details)
+> If you want the collapsed content to be searchable in browser use the [Accordion using details](#accordion-using-details)
 
 
 ### ~Accordion using radio inputs
