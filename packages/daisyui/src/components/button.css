@@ -162,7 +162,7 @@
 .btn-ghost {
   @layer daisyui.l1.l2.l3 {
     --btn-bg: #0000;
-    color: var(--btn-rest-fg, var(--btn-color, var(--color-base-content, currentColor)));
+    color: var(--btn-rest-fg, var(--btn-color, currentColor));
     --btn-border: #0000;
     background-image: none;
     --btn-inset: 0 0 0 0 oklch(0% 0 0/0);
