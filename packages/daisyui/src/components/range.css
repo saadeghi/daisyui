@@ -18,6 +18,8 @@
        input itself those units resolve against the viewport, so the thumb's
        fill shadow is painted at viewport width instead of track width. */
     container-type: inline-size;
+    /* containment zeroes the intrinsic width; restore it so shrink-to-fit parents don't collapse */
+    contain-intrinsic-inline-size: 8rem;
     @apply cursor-pointer overflow-hidden bg-transparent align-middle;
     width: clamp(3rem, 20rem, 100%);
     /* --radius-selector-max is a separate variable because ~ calc(min(calc(--var))) ~ gives build error in PostCSS+Nuxt */
