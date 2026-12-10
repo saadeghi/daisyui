@@ -1,5 +1,5 @@
 const version = ""
-import { pluginOptionsHandler } from "./functions/pluginOptionsHandler.js"
+import { pluginOptionsHandler, warnUnknownNames } from "./functions/pluginOptionsHandler.js"
 import { plugin } from "./functions/plugin.js"
 import { nestCssLayers } from "./functions/nestCssLayers.js"
 import { removeScrollLockSetters } from "./functions/removeScrollLockSetters.js"
@@ -15,6 +15,15 @@ export default plugin.withOptions(
         exclude,
         prefix = "",
       } = pluginOptionsHandler(options, addBase, themesObject, version)
+
+      const knownNames = [
+        ...Object.keys(base),
+        ...Object.keys(components),
+        ...Object.keys(utilities),
+        "themecontroller",
+      ]
+      warnUnknownNames("include", include, knownNames, options?.logs)
+      warnUnknownNames("exclude", exclude, knownNames, options?.logs)
 
       const shouldIncludeItem = (name) => {
         if (include && exclude) {

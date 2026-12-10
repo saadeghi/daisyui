@@ -1,4 +1,4 @@
-import { expect, test, mock } from "bun:test"
+import { expect, test, mock, spyOn } from "bun:test"
 import { pluginOptionsHandler } from "./pluginOptionsHandler"
 import { compile } from "tailwindcss"
 import daisyui from "../index.js"
@@ -105,6 +105,33 @@ test("pluginOptionsHandler should split comma separated filter strings", () => {
   expect(result.exclude).toEqual(["table", "status"])
 })
 
+test("pluginOptionsHandler should ignore dashes in filter names", () => {
+  const options = {
+    include: "file-input, radial-progress, hover-3d",
+    exclude: ["text-rotate", "theme-controller"],
+  }
+
+  const result = pluginOptionsHandler(options, mockAddBase, mockThemesObject, "1.0.0")
+
+  expect(result.include).toEqual(["fileinput", "radialprogress", "hover3d"])
+  expect(result.exclude).toEqual(["textrotate", "themecontroller"])
+})
+
+test("pluginOptionsHandler should skip theme-controller selectors with exclude: theme-controller", () => {
+  mockAddBase.mockReset()
+
+  pluginOptionsHandler(
+    { themes: ["light --default"], exclude: "theme-controller" },
+    mockAddBase,
+    mockThemesObject,
+    "1.0.0",
+  )
+
+  expect(mockAddBase).toHaveBeenCalledWith({
+    ":where(:root),[data-theme=light]": { color: "white" },
+  })
+})
+
 test("pluginOptionsHandler should normalize include before the single-theme return", () => {
   const options = { themes: ["light --default"], include: "table", logs: false }
 
@@ -140,6 +167,47 @@ test.each(filterBuildCases)(
     expect(css.includes(".status {")).toBe(hasStatus)
   },
 )
+
+test("Tailwind excludes components written with their docs name", async () => {
+  const compiler = await compile(
+    `@plugin "daisyui" { logs: false; themes: false; exclude: file-input, radial-progress; } @tailwind utilities;`,
+    { loadModule: mock().mockReturnValue(filterPluginModule) },
+  )
+  const css = compiler.build(["file-input", "radial-progress", "btn"])
+
+  expect(css.includes(".file-input")).toBe(false)
+  expect(css.includes(".radial-progress")).toBe(false)
+  expect(css.includes(".btn")).toBe(true)
+})
+
+test("unknown include/exclude names show a warning with a hint", async () => {
+  const warn = spyOn(console, "warn").mockImplementation(() => {})
+  const log = spyOn(console, "log").mockImplementation(() => {})
+
+  await compile(`@plugin "daisyui" { themes: false; exclude: accordion, buton, modal; }`, {
+    loadModule: mock().mockReturnValue(filterPluginModule),
+  })
+
+  const messages = warn.mock.calls.map(([message]) => message)
+  expect(messages.some((m) => m.includes('"accordion"') && m.includes('"collapse"'))).toBe(true)
+  expect(messages.some((m) => m.includes('"buton"'))).toBe(true)
+  expect(messages.some((m) => m.includes('"modal"'))).toBe(false)
+
+  warn.mockRestore()
+  log.mockRestore()
+})
+
+test("unknown include/exclude names don't show a warning with logs: false", async () => {
+  const warn = spyOn(console, "warn").mockImplementation(() => {})
+
+  await compile(`@plugin "daisyui" { logs: false; themes: false; include: pagination; }`, {
+    loadModule: mock().mockReturnValue(filterPluginModule),
+  })
+
+  expect(warn).not.toHaveBeenCalled()
+
+  warn.mockRestore()
+})
 
 test("pluginOptionsHandler should pass a blank include and exclude through, which arrive as 0 from css", () => {
   const options = { include: 0, exclude: 0 }

@@ -1,5 +1,43 @@
 import themeOrder from "./themeOrder.js"
 
+// include/exclude match file names (`fileinput`), but people often write the
+// component name from the docs (`file-input`), so dashes are ignored
+const normalizeNames = (value) => {
+  if (typeof value === "string") value = value.split(",")
+  if (!Array.isArray(value)) return value
+  return value.map((item) => (typeof item === "string" ? item.trim().replaceAll("-", "") : item))
+}
+
+// names from the docs or class names that are not file names
+const nameHints = {
+  accordion: "collapse",
+  btn: "button",
+  mockupbrowser: "mockup",
+  mockupcode: "mockup",
+  mockupphone: "mockup",
+  mockupwindow: "mockup",
+  pagination: "join",
+  stats: "stat",
+  step: "steps",
+  tabs: "tab",
+}
+
+const warnedNames = new Set()
+
+export const warnUnknownNames = (optionName, list, knownNames, logs) => {
+  if (logs === false || !Array.isArray(list)) return
+  for (const name of list) {
+    if (typeof name !== "string" || name === "" || knownNames.includes(name)) continue
+    const key = `${optionName}:${name}`
+    if (warnedNames.has(key)) continue
+    warnedNames.add(key)
+    const hint = nameHints[name] ? ` Did you mean "${nameHints[name]}"?` : ""
+    console.warn(
+      `daisyUI: "${name}" in \`${optionName}\` doesn't match any daisyUI file name, so it is ignored.${hint} https://daisyui.com/docs/config/#${optionName}`,
+    )
+  }
+}
+
 export const pluginOptionsHandler = (() => {
   let firstRun = true
   return (options, addBase, themesObject, packageVersion) => {
@@ -12,10 +50,8 @@ export const pluginOptionsHandler = (() => {
       prefix = "",
     } = options || {}
 
-    const includeList =
-      typeof include === "string" ? include.split(",").map((item) => item.trim()) : include
-    const excludeList =
-      typeof exclude === "string" ? exclude.split(",").map((item) => item.trim()) : exclude
+    const includeList = normalizeNames(include)
+    const excludeList = normalizeNames(exclude)
 
     if (logs !== false && firstRun) {
       console.log(
