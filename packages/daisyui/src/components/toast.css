@@ -1,7 +1,7 @@
 .toast {
   @layer daisyui.l1.l2.l3 {
     @apply fixed start-auto end-4 top-auto flex flex-col gap-2 bg-transparent;
-    bottom: calc(1rem + env(safe-area-inset-bottom));
+    bottom: calc(--spacing(4) + env(safe-area-inset-bottom));
     translate: var(--toast-x, 0) var(--toast-y, 0);
     width: max-content;
     max-width: calc(100vw - 2rem);
@@ -41,7 +41,7 @@
 .toast-bottom {
   @layer daisyui.l1.l2 {
     @apply top-auto;
-    bottom: calc(1rem + env(safe-area-inset-bottom));
+    bottom: calc(--spacing(4) + env(safe-area-inset-bottom));
     --toast-y: 0;
   }
 }

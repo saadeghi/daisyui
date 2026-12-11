@@ -128,7 +128,7 @@
     > .modal-box {
       @apply h-auto w-full max-w-none;
       max-height: calc(100vh - 5em);
-      padding-bottom: 1.5rem;
+      padding-bottom: --spacing(6);
       translate: 0 -100%;
       scale: 1;
       --modal-tl: 0;
@@ -146,7 +146,7 @@
     > .modal-box {
       @apply h-auto w-11/12 max-w-[32rem];
       max-height: calc(100vh - 5em);
-      padding-bottom: 1.5rem;
+      padding-bottom: --spacing(6);
       translate: 0 2%;
       scale: 98%;
       --modal-tl: var(--radius-box);
@@ -164,7 +164,7 @@
     > .modal-box {
       @apply h-auto w-full max-w-none;
       max-height: calc(100vh - 5em);
-      padding-bottom: calc(1.5rem + env(safe-area-inset-bottom));
+      padding-bottom: calc(--spacing(6) + env(safe-area-inset-bottom));
       translate: 0 100%;
       scale: 1;
       --modal-tl: var(--radius-box);
@@ -181,7 +181,7 @@
 
     > .modal-box {
       @apply h-screen max-h-none w-auto max-w-none;
-      padding-bottom: calc(1.5rem + env(safe-area-inset-bottom));
+      padding-bottom: calc(--spacing(6) + env(safe-area-inset-bottom));
       translate: -100% 0;
       scale: 1;
       --modal-tl: 0;
@@ -205,7 +205,7 @@
 
     > .modal-box {
       @apply h-screen max-h-none w-auto max-w-none;
-      padding-bottom: calc(1.5rem + env(safe-area-inset-bottom));
+      padding-bottom: calc(--spacing(6) + env(safe-area-inset-bottom));
       translate: 100% 0;
       scale: 1;
       --modal-tl: var(--radius-box);
