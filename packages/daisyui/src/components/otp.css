@@ -2,15 +2,18 @@
   @layer daisyui.l1.l2.l3 {
     @apply relative inline-flex cursor-text;
     font-family: var(
-      --font-mono,
-      ui-monospace,
-      SFMono-Regular,
-      Menlo,
-      Monaco,
-      Consolas,
-      "Liberation Mono",
-      "Courier New",
-      monospace
+      --otp-font,
+      var(
+        --font-mono,
+        ui-monospace,
+        SFMono-Regular,
+        Menlo,
+        Monaco,
+        Consolas,
+        "Liberation Mono",
+        "Courier New",
+        monospace
+      )
     );
     /* OTP codes read left-to-right (digits are bidi-LTR), so keep the boxes and
        the input aligned by pinning the component to LTR even inside dir="rtl". */
@@ -28,12 +31,14 @@
     }
     --otp-gap: calc(var(--otp-ch) * 0.5);
     --otp-w: calc(var(--otp-ch) * 2);
+    /* centres a digit in a box of any width */
+    --otp-pad: calc((var(--otp-w) - var(--otp-ch)) * 0.5);
     --otp-size: calc(var(--size-field, 0.25rem) * 10);
     --stride: calc(var(--otp-w) + var(--otp-gap));
     > input {
       @apply pointer-events-none start-0 z-1 m-0 appearance-none border-0 bg-transparent p-0 outline-0;
       field-sizing: content;
-      padding-inline-start: calc(var(--otp-ch) * 0.5 - 1px);
+      padding-inline-start: calc(var(--otp-pad) - 1px);
       text-indent: 1px;
       line-height: 1;
       letter-spacing: calc(var(--stride) - var(--otp-ch));
@@ -151,7 +156,7 @@
       outline: 2px solid #0000;
       outline-offset: 1px;
       z-index: 10;
-      margin-inline-start: calc(-1 * (var(--otp-gap) + var(--otp-ch) * 0.5));
+      margin-inline-start: calc(-1 * (var(--otp-gap) + var(--otp-pad)));
     }
 
     &:focus-within {
@@ -197,7 +202,7 @@
   &:after {
     outline-offset: calc((-1 * var(--border)) - 3px);
     @supports (font: -apple-system-body) {
-      --otp-w: calc(var(--otp-ch) * 2 - 1px);
+      width: calc(var(--otp-w) - 1px);
     }
   }
   &:has(input:valid:focus) {
