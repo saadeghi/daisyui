@@ -2,15 +2,18 @@
   @layer daisyui.l1.l2.l3 {
     @apply relative inline-flex cursor-text;
     font-family: var(
-      --font-mono,
-      ui-monospace,
-      SFMono-Regular,
-      Menlo,
-      Monaco,
-      Consolas,
-      "Liberation Mono",
-      "Courier New",
-      monospace
+      --otp-font,
+      var(
+        --font-mono,
+        ui-monospace,
+        SFMono-Regular,
+        Menlo,
+        Monaco,
+        Consolas,
+        "Liberation Mono",
+        "Courier New",
+        monospace
+      )
     );
     /* OTP codes read left-to-right (digits are bidi-LTR), so keep the boxes and
        the input aligned by pinning the component to LTR even inside dir="rtl". */
@@ -199,7 +202,7 @@
   &:after {
     outline-offset: calc((-1 * var(--border)) - 3px);
     @supports (font: -apple-system-body) {
-      --otp-w: calc(var(--otp-ch) * 2 - 1px);
+      width: calc(var(--otp-w) - 1px);
     }
   }
   &:has(input:valid:focus) {

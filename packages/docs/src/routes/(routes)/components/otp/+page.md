@@ -319,6 +319,27 @@ classnames:
 </label>
 ```
 
+### ~OTP with wider boxes
+#### Set --otp-w for the box width and --otp-gap for the space between boxes. The digits stay centered. To use a font other than monospace, set --otp-font, and set --otp-ch to that font's digit width.
+
+<label class="otp [--otp-w:3rem] [--otp-gap:0.75rem]">
+  <span></span>
+  <span></span>
+  <span></span>
+  <span></span>
+  <input type="text" autocomplete="one-time-code" inputmode="numeric" maxlength="4" pattern="[0-9]&#123;4}" required />
+</label>
+
+```html
+<label class="$$otp [--otp-w:3rem] [--otp-gap:0.75rem]">
+  <span></span>
+  <span></span>
+  <span></span>
+  <span></span>
+  <input type="text" autocomplete="one-time-code" inputmode="numeric" maxlength="4" pattern="[0-9]{4}" required />
+</label>
+```
+
 ### ~OTP disabled
 
 <label class="otp">
