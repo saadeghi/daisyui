@@ -7,7 +7,7 @@
 .stat {
   @layer daisyui.l1.l2.l3 {
     @apply inline-grid w-full gap-x-4 px-6 py-4;
-    grid-template-columns: repeat(1, 1fr);
+    grid-template-columns: minmax(0, 1fr) auto;
 
     &:not(:last-child) {
       border-inline-end: var(--border) dashed color-mix(in oklab, currentColor 10%, #0000);
@@ -39,7 +39,7 @@
 
 .stat-desc {
   @layer daisyui.l1.l2.l3 {
-    @apply text-base-content/60 col-start-1 whitespace-nowrap;
+    @apply text-base-content/60 col-start-1;
     font-size: 0.75rem;
   }
 }
