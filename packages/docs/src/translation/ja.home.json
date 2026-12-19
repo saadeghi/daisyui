@@ -128,11 +128,11 @@
   "Server": "Server",
   "UI blocks": "UI blocks",
   "spacing": "spacing",
-  "Links": "Links",
-  "Dashboard": "Dashboard",
-  "Result": "Result",
-  "Click": "Click",
+  "Links": "リンク",
+  "Dashboard": "ダッシュボード",
+  "Result": "結果",
+  "Click": "クリック",
   "how-to-customize": "カスタマイズ",
   "Theme Generator": "テーマジェネレーター",
-  "components": "components"
+  "components": "コンポーネント"
 }

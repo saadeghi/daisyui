@@ -611,7 +611,7 @@
   ":SUCCESS:": ":SUCCESS:",
   "daisyUI": "daisyUI",
   "On recent Chromium based browsers vertical scrollbar presence is detected automatically. On Safari and on mobile devices the scrollbar is displayed as overlay so there will not be gutter. On Firefox you need to detect the presence of vertical scrollbar and set the `scrollbar-gutter: stable` or `scrollbar-gutter: unset` on `:root` element yourself.": "最近の Chromium 系ブラウザでは、縦スクロールバーの有無が自動で検出されます。Safari とモバイル端末ではスクロールバーがオーバーレイ表示されるため、余白 (gutter) はできません。Firefox では、縦スクロールバーの有無を自分で検出し、`:root` 要素に `scrollbar-gutter: stable` または `scrollbar-gutter: unset` を設定する必要があります。",
-  "Next": "Next",
+  "Next": "次へ",
   "Login": "Login",
   "Reset": "Reset",
   "New": "New",
