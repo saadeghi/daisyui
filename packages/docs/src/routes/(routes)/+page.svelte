@@ -1231,7 +1231,7 @@
       <div class="w-full px-2 py-40 lg:px-10">
         <div class="text-center">
           <h2
-            class="font-title relative z-2 mx-auto text-[clamp(2.5rem,6vw,4.5rem)] leading-none font-black"
+            class="font-title relative z-2 mx-auto text-[clamp(2.5rem,6vw,4.5rem)] leading-none font-black break-keep"
           >
             <span
               class="motion-reduce:opacity-100!"
@@ -1889,7 +1889,7 @@
   <div class="sticky top-20 w-full px-2 pt-40 lg:px-10">
     <div class="text-center">
       <h2
-        class="font-title relative z-2 mx-auto text-[clamp(2.5rem,6vw,4.5rem)] leading-none font-black"
+        class="font-title relative z-2 mx-auto text-[clamp(2.5rem,6vw,4.5rem)] leading-none font-black break-keep"
       >
         <span
           class="motion-reduce:opacity-100!"
