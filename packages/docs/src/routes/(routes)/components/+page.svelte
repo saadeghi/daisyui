@@ -20,23 +20,24 @@
     </div>
     <div class="not-prose grid grid-cols-1 gap-4 sm:grid-cols-2 md:grid-cols-3! lg:grid-cols-4">
       {#each components as { slug, title, desc }}
-        <a
-          class="card card-sm hover:bg-base-200 transition-all duration-200 hover:-translate-y-1"
-          href={`${$page.url.pathname.replace(/\/$/, "")}/${slug}/`}
-        >
-          <figure class="px-3 pt-3">
-            <img
-              loading="lazy"
-              src={`https://img.daisyui.com/images/components/${slug}.webp`}
-              class="border-base-content/5 bg-base-300 rounded-lg border"
-              alt={`Tailwind CSS ${title} component`}
-            />
-          </figure>
-          <div class="card-body relative">
-            <h2 class="card-title text-sm font-normal">
-              <Translate text={title} />
-            </h2>
-            <p class="sr-only opacity-50"><Translate text={desc || ""} /></p>
+        <a class="group relative flex" href={`${$page.url.pathname.replace(/\/$/, "")}/${slug}/`}>
+          <div
+            class="card card-sm group-hover:bg-base-200 w-full transition-all duration-200 group-hover:-translate-y-1"
+          >
+            <figure class="px-3 pt-3">
+              <img
+                loading="lazy"
+                src={`https://img.daisyui.com/images/components/${slug}.webp`}
+                class="border-base-content/5 bg-base-300 rounded-lg border"
+                alt={`Tailwind CSS ${title} component`}
+              />
+            </figure>
+            <div class="card-body relative">
+              <h2 class="card-title text-sm font-normal">
+                <Translate text={title} />
+              </h2>
+              <p class="sr-only opacity-50"><Translate text={desc || ""} /></p>
+            </div>
           </div>
         </a>
       {/each}
