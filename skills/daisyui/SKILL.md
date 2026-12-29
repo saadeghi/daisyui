@@ -81,6 +81,7 @@ daisyUI components | [./components/](./components/) | You must read the applicab
 - [range](./components/range.md)
 - [rating](./components/rating.md)
 - [select](./components/select.md)
+- [sheet](./components/sheet.md)
 - [skeleton](./components/skeleton.md)
 - [stack](./components/stack.md)
 - [stat](./components/stat.md)
