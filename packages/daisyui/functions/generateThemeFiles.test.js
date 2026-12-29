@@ -10,8 +10,7 @@ const tempDirs = createTempDirTracker("daisyui-theme-files-")
 afterEach(tempDirs.cleanup)
 
 test("wrapContent puts the light theme in the base layer and includes :root", () => {
-  expect(wrapContent("light", "--color-primary: red;\n"))
-    .toBe(`@layer base {
+  expect(wrapContent("light", "--color-primary: red;\n")).toBe(`@layer base {
 :root,:root:has(input.theme-controller[value=light]:checked),[data-theme="light"] {
 --color-primary: red;
 }
@@ -20,8 +19,7 @@ test("wrapContent puts the light theme in the base layer and includes :root", ()
 })
 
 test("wrapContent puts other themes in the base layer and omits :root", () => {
-  expect(wrapContent("dark", "--color-primary: black;\n"))
-    .toBe(`@layer base {
+  expect(wrapContent("dark", "--color-primary: black;\n")).toBe(`@layer base {
 :root:has(input.theme-controller[value=dark]:checked),[data-theme="dark"] {
 --color-primary: black;
 }
