@@ -26,7 +26,7 @@
     @supports not (timeline-scope: --v) {
       &:has(.diff-resizer:is(input)):not(:has(.diff-resizer:not(input))) {
         .diff-resizer:is(input) {
-          @apply relative isolate z-2 col-start-1 row-start-2 block h-3 w-[50cqi] max-w-[calc(100cqi-1rem)] min-w-[1rem] resize-x overflow-hidden appearance-none opacity-0;
+          @apply relative isolate z-2 col-start-1 row-start-2 block h-3 w-[50cqi] max-w-[calc(100cqi-1rem)] min-w-[1rem] resize-x appearance-none overflow-hidden opacity-0;
           transform: scaleY(5) translate(0.32rem, 50%);
           transform-origin: 100% 100%;
           clip-path: inset(calc(100% - 0.75rem) 0 0 calc(100% - 0.75rem));
@@ -48,7 +48,8 @@
         }
       }
     }
-    @supports (overflow: -webkit-paged-x) and (-webkit-overflow-scrolling: touch) and (not (timeline-scope: --v)) {
+    @supports (overflow: -webkit-paged-x) and (-webkit-overflow-scrolling: touch) and
+      (not (timeline-scope: --v)) {
       &:focus {
         .diff-resizer {
           min-width: 1rem;
