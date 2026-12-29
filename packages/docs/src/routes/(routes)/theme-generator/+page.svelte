@@ -229,7 +229,9 @@
 
     // Then, load themes from localStorage
     if (storedThemesValue !== null && !storedThemes) localStorage.removeItem(LS_KEY)
-    builtinThemes = initialThemes.filter((theme) => theme.type === "builtin").map(withOptimalDimMixes)
+    builtinThemes = initialThemes
+      .filter((theme) => theme.type === "builtin")
+      .map(withOptimalDimMixes)
     customThemes = initialThemes.filter((theme) => theme.type === "custom").map(withOptimalDimMixes)
 
     // If we have a URL theme, check if it matches an existing custom theme
