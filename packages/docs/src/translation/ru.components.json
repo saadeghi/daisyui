@@ -684,6 +684,6 @@
   "Set `--scroll-fade-size` to change the shade size": "Set `--scroll-fade-size` to change the shade size",
   "Set `--scroll-fade-color` to match the surface behind the shade": "Set `--scroll-fade-color` to match the surface behind the shade",
   "A `max-height` on the container bounds the scroller": "A `max-height` on the container bounds the scroller",
-  "`--scroll-fade-offset` starts the shade below the pinned header": "`--scroll-fade-offset` starts the shade below the pinned header",
+  "`--scroll-fade-offset` keeps the shade solid until the pinned header ends": "`--scroll-fade-offset` keeps the shade solid until the pinned header ends",
   "The shade appears only while there is more content in that direction. Padding on `.scroll-fade-body` shows as a gap around the shade, so pad the content inside it instead.": "The shade appears only while there is more content in that direction. Padding on `.scroll-fade-body` shows as a gap around the shade, so pad the content inside it instead."
 }
