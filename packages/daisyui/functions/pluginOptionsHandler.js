@@ -43,7 +43,9 @@ export const pluginOptionsHandler = (() => {
 
         if (flags.includes("--prefersdark")) {
           // Use :root:not([data-theme]) for dark mode specificity
-          addBase({ "@media (prefers-color-scheme: dark)": { [`${root}:not([data-theme])`]: theme } })
+          addBase({
+            "@media (prefers-color-scheme: dark)": { [`${root}:not([data-theme])`]: theme },
+          })
         }
       }
     }
@@ -56,7 +58,11 @@ export const pluginOptionsHandler = (() => {
       }
 
       if (themesObject["dark"]) {
-        addBase({ "@media (prefers-color-scheme: dark)": { [`${root}:not([data-theme])`]: themesObject["dark"] } })
+        addBase({
+          "@media (prefers-color-scheme: dark)": {
+            [`${root}:not([data-theme])`]: themesObject["dark"],
+          },
+        })
       }
 
       themeOrder.forEach((themeName) => {
@@ -89,7 +95,9 @@ export const pluginOptionsHandler = (() => {
         const [themeName, ...flags] = themeOption.split(" ")
         if (flags.includes("--prefersdark")) {
           addBase({
-            "@media (prefers-color-scheme: dark)": { [`${root}:not([data-theme])`]: themesObject[themeName] },
+            "@media (prefers-color-scheme: dark)": {
+              [`${root}:not([data-theme])`]: themesObject[themeName],
+            },
           })
         }
       })
