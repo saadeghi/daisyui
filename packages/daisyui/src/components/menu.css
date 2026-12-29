@@ -201,7 +201,7 @@
       --menu-paged-row-rest-x: 0;
       --menu-paged-row-rest-y: -100%;
 
-      [dir="rtl"] & {
+      &:dir(rtl) {
         --menu-paged-arrow: -135deg;
         --menu-paged-back-arrow: 45deg;
         --menu-paged-close-x: 0;
@@ -312,7 +312,7 @@
     --menu-paged-enter-y: 0;
     --menu-paged-row-rest-x: -100%;
     --menu-paged-row-rest-y: 0;
-    [dir="rtl"] & {
+    &:dir(rtl) {
       --menu-paged-arrow: -45deg;
       --menu-paged-back-arrow: 135deg;
       --menu-paged-close-x: -100%;

@@ -31,7 +31,7 @@
           border-right: 1px solid;
           background-color: #0000;
         }
-        [dir="rtl"] & + *:before {
+        &:dir(rtl) + *:before {
           rotate: -135deg;
         }
       }
