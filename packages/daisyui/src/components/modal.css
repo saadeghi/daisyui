@@ -114,6 +114,8 @@
     box-shadow: oklch(0% 0 0/ 0.25) 0px 25px 50px -12px;
     overflow-y: auto;
     overscroll-behavior: contain;
+    max-height: calc(100vh - 5em);
+    max-height: calc(100dvh - 5em);
     @media (forced-colors: active) {
       outline: 1px solid;
       outline-offset: -1px;
@@ -127,7 +129,6 @@
 
     > .modal-box {
       @apply h-auto w-full max-w-none;
-      max-height: calc(100vh - 5em);
       translate: 0 -100%;
       scale: 1;
       --modal-tl: 0;
@@ -144,7 +145,6 @@
 
     > .modal-box {
       @apply h-auto w-11/12 max-w-[32rem];
-      max-height: calc(100vh - 5em);
       translate: 0 2%;
       scale: 98%;
       --modal-tl: var(--radius-box);
@@ -161,7 +161,6 @@
 
     > .modal-box {
       @apply h-auto w-full max-w-none;
-      max-height: calc(100vh - 5em);
       translate: 0 100%;
       scale: 1;
       --modal-tl: var(--radius-box);
